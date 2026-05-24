@@ -19,5 +19,5 @@ Siga os passos abaixo para configurar e executar o projeto localmente.
 
 ### 1. Clonar o Repositório
 ```bash
-git clone <LINK_DO_SEU_REPOSITORIO>
+git clone <git@github.com:raffael-marinho/crud_django_extra.git>
 cd crud_django_extra
